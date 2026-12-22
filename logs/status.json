@@ -1,0 +1,9 @@
+{
+  "running": false,
+  "pid": null,
+  "state": "stopped",
+  "detail": "Dihentikan lewat stop.bat",
+  "model": "deepseek-v4.1-flash:netra",
+  "llm_active": true,
+  "updated_at": "2026-12-22 16:42:14"
+}

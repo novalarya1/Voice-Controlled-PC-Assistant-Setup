@@ -1,0 +1,59 @@
+{
+  "assistant_name": "Asisten",
+  "language": "id-ID",
+  "auto_multilingual": true,
+  "supported_languages": [
+    "id-ID",
+    "en-US",
+    "ja-JP"
+  ],
+  "require_wake_word": false,
+  "wake_words": [
+    "halo asisten",
+    "hai asisten",
+    "hey asisten",
+    "oke asisten",
+    "asisten",
+    "hey assistant",
+    "hello assistant",
+    "ok assistant",
+    "assistant",
+    "ハローアシスタント",
+    "ヘイアシスタント",
+    "アシスタント"
+  ],
+  "follow_up_window_seconds": 8,
+  "confirmation_timeout_seconds": 15,
+  "audio": {
+    "sample_rate": 16000,
+    "chunk_ms": 100,
+    "min_energy_threshold": 280,
+    "energy_multiplier": 2.4,
+    "pre_roll_ms": 400,
+    "silence_timeout_idle": 0.75,
+    "silence_timeout_command": 1.15,
+    "silence_timeout_dictation": 1.4,
+    "max_phrase_seconds": 12,
+    "input_device": null,
+    "play_chimes": true
+  },
+  "tts": {
+    "engine": "edge",
+    "edge_voice": "id-ID-GadisNeural",
+    "edge_rate": "+5%",
+    "fallback_rate": 175
+  },
+  "llm": {
+    "enabled": true,
+    "provider": "sumopod",
+    "base_url": "https://ai.sumopod.com/v1",
+    "model": "gpt-4o-mini",
+    "max_history_turns": 6
+  },
+  "ui": {
+    "show_overlay": true,
+    "start_paused": false
+  },
+  "custom_apps": {},
+  "custom_websites": {}
+}

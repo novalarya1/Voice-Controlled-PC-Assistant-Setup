@@ -1,0 +1,7 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+
+".venv\Scripts\python.exe" status_check.py --stop
+echo.
+pause
